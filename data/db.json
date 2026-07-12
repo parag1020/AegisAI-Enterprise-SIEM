@@ -1,0 +1,934 @@
+{
+  "users": [
+    {
+      "id": "usr_1",
+      "username": "parag_soc",
+      "email": "paragpateld1020@gmail.com",
+      "passwordHash": "$2b$10$xyzFakeHashForInternship",
+      "fullName": "Parag Patel",
+      "role": "Senior Analyst",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=150&auto=format&fit=crop&q=80",
+      "team": "Aegis Red Team & Incident Response",
+      "bio": "Senior SOC Analyst & Cybersecurity Researcher specializing in agentic security orchestration, threat mapping, and cloud vulnerability response."
+    },
+    {
+      "id": "usr_2",
+      "username": "analyst_beta",
+      "email": "beta@aegis.ai",
+      "passwordHash": "$2b$10$abcFakeHashForBeta",
+      "fullName": "Beta Analyst",
+      "role": "Analyst",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150&auto=format&fit=crop&q=80",
+      "team": "L1 Triage Team",
+      "bio": "SOC Analyst focused on log correlation, firewall event logs, and early intrusion analysis."
+    }
+  ],
+  "alerts": [
+    {
+      "id": "alt_edr_1783753686399",
+      "title": "Adversary Signature Triggered on Parag",
+      "source": "AegisAgent EDR Guard",
+      "category": "EDR Detection Rule",
+      "severity": "CRITICAL",
+      "status": "NEW",
+      "timestamp": "2026-07-11T07:08:06.399Z",
+      "description": "Core Aegis Shield monitoring ruleset triggered an autonomous compromise alarm on host Parag. Identified signature: Malware execution: LSASS credential dumper (mimikatz.exe, PID 7605). Mapped MITRE criteria: T1003 (OS Credential Dumping).",
+      "hostname": "Parag",
+      "ipAddress": "192.168.1.14",
+      "mitreTactic": "Impact (TA0040)",
+      "mitreTechnique": "T1003 (OS Credential Dumping)",
+      "rawPayload": "{\n  \"hostname\": \"Parag\",\n  \"ipAddress\": \"192.168.1.14\",\n  \"cpuUsage\": 94.2,\n  \"ramUsage\": 88.5,\n  \"diskUsage\": 41.9,\n  \"processes\": [\n    {\n      \"id\": 7605,\n      \"name\": \"mimikatz.exe\",\n      \"workingSet\": 15.6,\n      \"path\": \"C:\\\\Users\\\\Public\\\\mimikatz.exe\"\n    },\n    {\n      \"id\": 7432,\n      \"name\": \"Code.exe\",\n      \"workingSet\": 512.5,\n      \"cpuPercent\": 52.9,\n      \"path\": \"C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Microsoft VS Code\\\\Code.exe\"\n    },\n    {\n      \"id\": 14936,\n      \"name\": \"Code.exe\",\n      \"workingSet\": 501.3,\n      \"cpuPercent\": 30.7,\n      \"path\": \"C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Microsoft VS Code\\\\Code.exe\"\n    },\n    {\n      \"id\": 5716,\n      \"name\": \"MsMpEng.exe\",\n      \"workingSet\": 495,\n      \"cpuPercent\": 189,\n      \"path\": \"C:\\\\ProgramData\\\\Microsoft\\\\Windows Defender\\\\Platform\\\\4.18.26060.3008-0\\\\MsMpEng.exe\"\n    },\n    {\n      \"id\": 14488,\n      \"name\": \"PhoneExperienceHost.exe\",\n      \"workingSet\": 396.7,\n      \"cpuPercent\": 1.4,\n      \"path\": \"C:\\\\Program Files\\\\WindowsApps\\\\Microsoft.YourPhone_1.26052.144.0_x64__8wekyb3d8bbwe\\\\PhoneExperienceHost.exe\"\n    },\n    {\n      \"id\": 14856,\n      \"name\": \"chrome.exe\",\n      \"workingSet\": 371,\n      \"cpuPercent\": 14.6,\n      \"path\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\"\n    },\n    {\n      \"id\": 10628,\n      \"name\": \"explorer.exe\",\n      \"workingSet\": 362.1,\n      \"cpuPercent\": 3.4,\n      \"path\": \"C:\\\\Windows\\\\explorer.exe\"\n    },\n    {\n      \"id\": 8800,\n      \"name\": \"chrome.exe\",\n      \"workingSet\": 361.6,\n      \"cpuPercent\": 41.5,\n      \"path\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\"\n    },\n    {\n      \"id\": 15656,\n      \"name\": \"chrome.exe\",\n      \"workingSet\": 353.1,\n      \"cpuPercent\": 79.7,\n      \"path\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\"\n    },\n    {\n      \"id\": 7172,\n      \"name\": \"chrome.exe\",\n      \"workingSet\": 310.5,\n      \"cpuPercent\": 0,\n      \"path\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\"\n    },\n    {\n      \"id\": 16380,\n      \"name\": \"chrome.exe\",\n      \"workingSet\": 305.8,\n      \"cpuPercent\": 0.3,\n      \"path\": \"C:\\\\Program Files\\\\Google\\\\Chrome\\\\Application\\\\chrome.exe\"\n    },\n    {\n      \"id\": 6040,\n      \"name\": \"splunkd.exe\",\n      \"workingSet\": 249.6,\n      \"cpuPercent\": 20.7,\n      \"path\": \"C:\\\\Program Files\\\\Splunk\\\\bin\\\\splunkd.exe\"\n    },\n    {\n      \"id\": 12136,\n      \"name\": \"MSPCManager.exe\",\n      \"workingSet\": 244.9,\n      \"cpuPercent\": 1.4,\n      \"path\": \"C:\\\\Program Files\\\\WindowsApps\\\\Microsoft.MicrosoftPCManager_3.21.4.0_x64__8wekyb3d8bbwe\\\\PCManager\\\\MSPCManager.exe\"\n    },\n    {\n      \"id\": 3824,\n      \"name\": \"MemCompression\",\n      \"workingSet\": 220.1,\n      \"cpuPercent\": 0.3,\n      \"path\": \"MemCompression\"\n    },\n    {\n      \"id\": 3752,\n      \"name\": \"Code.exe\",\n      \"workingSet\": 213.4,\n      \"cpuPercent\": 6,\n      \"path\": \"C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Microsoft VS Code\\\\Code.exe\"\n    },\n    {\n      \"id\": 21932,\n      \"name\": \"Code.exe\",\n      \"workingSet\": 208.4,\n      \"cpuPercent\": 39.9,\n      \"path\": \"C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Microsoft VS Code\\\\Code.exe\"\n    },\n    {\n      \"id\": 10516,\n      \"name\": \"CrossDeviceService.exe\",\n      \"workingSet\": 204.8,\n      \"cpuPercent\": 2.6,\n      \"path\": \"C:\\\\Program Files\\\\WindowsApps\\\\MicrosoftWindows.CrossDevice_1.26042.110.0_x64__cw5n1h2txyewy\\\\CrossDeviceService.exe\"\n    },\n    {\n      \"id\": 3200,\n      \"name\": \"Code.exe\",\n      \"workingSet\": 194.8,\n      \"cpuPercent\": 57,\n      \"path\": \"C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Microsoft VS Code\\\\Code.exe\"\n    },\n    {\n      \"id\": 14596,\n      \"name\": \"node.exe\",\n      \"workingSet\": 187.5,\n      \"cpuPercent\": 0.3,\n      \"path\": \"C:\\\\Program Files\\\\nodejs\\\\node.exe\"\n    },\n    {\n      \"id\": 11424,\n      \"name\": \"StartMenuExperienceHost.exe\",\n      \"workingSet\": 185.1,\n      \"cpuPercent\": 0,\n      \"path\": \"C:\\\\Windows\\\\SystemApps\\\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\\\StartMenuExperienceHost.exe\"\n    },\n    {\n      \"id\": 17020,\n      \"name\": \"Code.exe\",\n      \"workingSet\": 185,\n      \"cpuPercent\": 3.7,\n      \"path\": \"C:\\\\Users\\\\DELL\\\\AppData\\\\Local\\\\Programs\\\\Microsoft VS Code\\\\Code.exe\"\n    }\n  ],\n  \"connections\": [\n    {\n      \"localAddress\": \"192.168.1.14\",\n      \"localPort\": 49152,\n      \"remoteAddress\": \"185.220.101.4\",\n      \"remotePort\": 4444,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"127.0.0.1\",\n      \"localPort\": 8191,\n      \"remoteAddress\": \"127.0.0.1\",\n      \"remotePort\": 2006,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"192.168.1.14\",\n      \"localPort\": 9851,\n      \"remoteAddress\": \"172.67.75.28\",\n      \"remotePort\": 443,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"192.168.1.14\",\n      \"localPort\": 137,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"NONE\"\n    },\n    {\n      \"localAddress\": \"127.0.0.1\",\n      \"localPort\": 1987,\n      \"remoteAddress\": \"127.0.0.1\",\n      \"remotePort\": 51160,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"fe80::9ddc:3ae5:5be8:7af8\",\n      \"localPort\": 63393,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"NONE\"\n    },\n    {\n      \"localAddress\": \"127.0.0.1\",\n      \"localPort\": 55715,\n      \"remoteAddress\": \"127.0.0.1\",\n      \"remotePort\": 8191,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"0.0.0.0\",\n      \"localPort\": 5353,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"NONE\"\n    },\n    {\n      \"localAddress\": \"::\",\n      \"localPort\": 5355,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"NONE\"\n    },\n    {\n      \"localAddress\": \"0.0.0.0\",\n      \"localPort\": 49665,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"LISTEN\"\n    },\n    {\n      \"localAddress\": \"127.0.0.1\",\n      \"localPort\": 8001,\n      \"remoteAddress\": \"127.0.0.1\",\n      \"remotePort\": 34759,\n      \"state\": \"TIME_WAIT\"\n    },\n    {\n      \"localAddress\": \"127.0.0.1\",\n      \"localPort\": 50671,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"LISTEN\"\n    },\n    {\n      \"localAddress\": \"::\",\n      \"localPort\": 7680,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"LISTEN\"\n    },\n    {\n      \"localAddress\": \"127.0.0.1\",\n      \"localPort\": 14331,\n      \"remoteAddress\": \"127.0.0.1\",\n      \"remotePort\": 8191,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"127.0.0.1\",\n      \"localPort\": 2006,\n      \"remoteAddress\": \"127.0.0.1\",\n      \"remotePort\": 8191,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"192.168.1.14\",\n      \"localPort\": 63870,\n      \"remoteAddress\": \"172.67.69.226\",\n      \"remotePort\": 443,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"::\",\n      \"localPort\": 24678,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"LISTEN\"\n    },\n    {\n      \"localAddress\": \"192.168.1.14\",\n      \"localPort\": 5353,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"NONE\"\n    },\n    {\n      \"localAddress\": \"::\",\n      \"localPort\": 49664,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"LISTEN\"\n    },\n    {\n      \"localAddress\": \"127.0.0.1\",\n      \"localPort\": 34763,\n      \"remoteAddress\": \"127.0.0.1\",\n      \"remotePort\": 9997,\n      \"state\": \"TIME_WAIT\"\n    },\n    {\n      \"localAddress\": \"::\",\n      \"localPort\": 49668,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"LISTEN\"\n    },\n    {\n      \"localAddress\": \"::1\",\n      \"localPort\": 24678,\n      \"remoteAddress\": \"::1\",\n      \"remotePort\": 29130,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"192.168.1.14\",\n      \"localPort\": 41071,\n      \"remoteAddress\": \"20.189.172.32\",\n      \"remotePort\": 443,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"::\",\n      \"localPort\": 135,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"LISTEN\"\n    },\n    {\n      \"localAddress\": \"127.0.0.1\",\n      \"localPort\": 50673,\n      \"remoteAddress\": \"127.0.0.1\",\n      \"remotePort\": 50671,\n      \"state\": \"ESTABLISHED\"\n    },\n    {\n      \"localAddress\": \"127.0.0.1\",\n      \"localPort\": 50669,\n      \"remoteAddress\": \"*\",\n      \"remotePort\": 0,\n      \"state\": \"LISTEN\"\n    }\n  ],\n  \"services\": [\n    {\n      \"name\": \"WinDefend\",\n      \"displayName\": \"Windows Defender Antivirus Service\",\n      \"status\": \"RUNNING\"\n    },\n    {\n      \"name\": \"MpsSvc\",\n      \"displayName\": \"Windows Defender Firewall\",\n      \"status\": \"RUNNING\"\n    },\n    {\n      \"name\": \"AegisAgent\",\n      \"displayName\": \"AegisAI Local EDR Daemon\",\n      \"status\": \"RUNNING\"\n    }\n  ],\n  \"eventLogs\": [\n    {\n      \"timestamp\": \"2026-07-11T12:38:04.796321\",\n      \"id\": 4624,\n      \"source\": \"Security-Auditing\",\n      \"message\": \"User login session verified on local workstation.\",\n      \"level\": \"INFO\"\n    },\n    {\n      \"timestamp\": \"2026-07-11T12:38:04.796321\",\n      \"id\": 7036,\n      \"source\": \"Service-Control-Manager\",\n      \"message\": \"The Windows Defender Antivirus service was launched.\",\n      \"level\": \"INFO\"\n    }\n  ]\n}",
+      "aiExplanation": "CRITICAL: Direct endpoint exploitation detected on Parag (192.168.1.14) via active EDR payload parsing. The threat indicator 'Malware execution: LSASS credential dumper (mimikatz.exe, PID 7605)' is classified as high-confidence and maps directly to enterprise-disrupting patterns.",
+      "aiRemediation": "1. Immediately execute active SOAR host-isolation command targeting Parag.\n2. Detach compromised Active Directory endpoint keys and access roles.\n3. Terminate the anomalous process stack executing on the client target machine.\n4. Collect forensic volatile RAM logs from Host Settings."
+    },
+    {
+      "id": "alt_1001",
+      "title": "Ransomware Execution Sequence Detected",
+      "source": "CrowdStrike Falcon Falcon-EP-09",
+      "category": "Malware / Ransomware",
+      "severity": "CRITICAL",
+      "status": "NEW",
+      "timestamp": "2026-07-01T04:10:00Z",
+      "description": "Anomalous mass file encryption detected on SQL-PROD-01. File extensions changing to '.aegis_ransom'. Volume Shadow Copies deletion command initiated via PowerShell: vssadmin.exe delete shadows /all /quiet.",
+      "hostname": "SQL-PROD-01.aegis.internal",
+      "ipAddress": "10.0.12.45",
+      "mitreTactic": "Impact (TA0040)",
+      "mitreTechnique": "Data Encrypted for Impact (T1486)",
+      "rawPayload": "{\n  \"event_id\": \"evt_99812\",\n  \"agent_id\": \"cs-agent-0092\",\n  \"process_name\": \"powershell.exe\",\n  \"process_path\": \"C:\\\\Windows\\\\System32\\\\WindowsPowerShell\\\\v1.0\\\\powershell.exe\",\n  \"command_line\": \"powershell.exe -NoProfile -ExecutionPolicy Bypass -Command \\\"& {Get-Volume | ForEach-Object { $p = $_.DriveLetter + ':\\\\'; Get-ChildItem -Path $p -Recurse -Exclude *.exe,*.dll | ForEach-Object { Encrypt-Aegis $_.FullName } }; vssadmin.exe delete shadows /all /quiet}\\\"\",\n  \"parent_process\": \"explorer.exe\",\n  \"entropy_threshold\": 7.92,\n  \"files_modified_count\": 342,\n  \"target_directory\": \"D:\\\\SQLData\\\\Backups\\\\\"\n}",
+      "aiExplanation": "[SIMULATOR MODE - GEMINI_API_KEY placeholder active]\n\nDetailed security triage suggests critical administrative credential compromise on host SQL-PROD-01.aegis.internal. Power-shell volume shadow deletes indicate LockBit-derived ransomware activity attempting backup obstruction. Ensure Host Isolation APIs are called via the Active SOAR Dashboard immediately.",
+      "aiRemediation": "[SIMULATOR MODE - GEMINI_API_KEY placeholder active]\n\n### Active Response Remediation Playbook:\n1. **Quarantine Target Asset**: Invoke host firewall rules to isolate SQL-PROD-01.aegis.internal from server segment nodes.\n2. **Access Token Revocation**: Temporarily disable local administrative credentials and active assumed roles.\n3. **Dump Process Trees**: Collect core volatile memory logs targeting anomalous execution handles.\n4. **Patch Verification**: Deploy vulnerability verification filters to verify patching requirements."
+    },
+    {
+      "id": "alt_1002",
+      "title": "Suspicious API Access to User Secrets",
+      "source": "AWS GuardDuty AWS-CloudTrail-S3",
+      "category": "Cloud / Exfiltration",
+      "severity": "HIGH",
+      "status": "UNDER_INVESTIGATION",
+      "timestamp": "2026-07-01T03:52:10Z",
+      "description": "API call GetSecretValue triggered from anomalous IP address mapping to bulletproof hosting provider. Calling principal: IAM-Developer-Role-01.",
+      "hostname": "aws-prod-k8s-ap-southeast-1",
+      "ipAddress": "185.190.140.22",
+      "mitreTactic": "Credential Access (TA0006)",
+      "mitreTechnique": "Credentials from Password Stores (T1555)",
+      "rawPayload": "{\n  \"eventVersion\": \"1.08\",\n  \"userIdentity\": {\n    \"type\": \"AssumedRole\",\n    \"principalId\": \"AROA1234567890:Developer-Parag\",\n    \"arn\": \"arn:aws:iam::123456789012:role/IAM-Developer-Role-01\"\n  },\n  \"eventTime\": \"2026-07-01T03:52:10Z\",\n  \"eventSource\": \"secretsmanager.amazonaws.com\",\n  \"eventName\": \"GetSecretValue\",\n  \"awsRegion\": \"ap-southeast-1\",\n  \"sourceIPAddress\": \"185.190.140.22\",\n  \"userAgent\": \"aws-sdk-go/1.44.122 (go1.18.3; linux; amd64)\",\n  \"requestParameters\": {\n    \"secretId\": \"arn:aws:secretsmanager:ap-southeast-1:123456789012:secret:PROD_DB_PASSWD-x8y9z\"\n  }\n}",
+      "aiExplanation": "HIGH: AWS Secrets Manager credential access by principal Developer-Parag originating from a known threat provider block (185.190.140.22) in Netherlands. This deviates from standard developer IP scopes and suggests IAM role compromise.",
+      "aiRemediation": "1. Temporarily detach Administrator/Secret permissions from IAM-Developer-Role-01.\n2. Invalidate active AWS STS assumed role sessions for Developer-Parag.\n3. Verify Developer's local physical location and multi-factor authentication logs."
+    },
+    {
+      "id": "alt_1003",
+      "title": "Multiple SSH Authentication Failures (Brute Force)",
+      "source": "Linux AuthLog Syslog-Collector",
+      "category": "Intrusion / Brute Force",
+      "severity": "MEDIUM",
+      "status": "NEW",
+      "timestamp": "2026-07-01T04:22:15Z",
+      "description": "142 failed SSH login attempts for user 'root' and 'admin' within a 60-second window from 198.51.100.74.",
+      "hostname": "GATEWAY-DMZ-01",
+      "ipAddress": "198.51.100.74",
+      "mitreTactic": "Credential Access (TA0006)",
+      "mitreTechnique": "Brute Force (T1110)",
+      "rawPayload": "{\n  \"log_source\": \"/var/log/auth.log\",\n  \"failed_count\": 142,\n  \"attack_duration_seconds\": 60,\n  \"target_usernames\": [\n    \"root\",\n    \"admin\",\n    \"ubuntu\",\n    \"test\",\n    \"postgres\"\n  ],\n  \"port\": 22,\n  \"auth_method\": \"password\"\n}",
+      "aiExplanation": "MEDIUM: SSH Dictionary password spraying/brute force targeting the external facing DMZ Gateway. No successful authentication is correlated in the syslog yet.",
+      "aiRemediation": "1. Apply IP block list to 198.51.100.74 on external firewall.\n2. Ensure SSH root login is disabled in sshd_config.\n3. Validate fail2ban daemon status on GATEWAY-DMZ-01."
+    },
+    {
+      "id": "alt_1004",
+      "title": "Local Privilege Escalation Attempt (CVE-2024-1082)",
+      "source": "Aegis agent-EASM-Win11",
+      "category": "Privilege Escalation",
+      "severity": "HIGH",
+      "status": "NEW",
+      "timestamp": "2026-07-01T04:01:05Z",
+      "description": "Exploit signature matching CVE-2024-1082 (Windows Kernel EoP) executed by local user 'guest_temp'. Exploit attempted to elevate context to NT AUTHORITY\\SYSTEM.",
+      "hostname": "WS-ENG-L12",
+      "ipAddress": "10.0.15.89",
+      "mitreTactic": "Privilege Escalation (TA0004)",
+      "mitreTechnique": "Exploitation for Privilege Escalation (T1068)",
+      "rawPayload": "{\n  \"cve\": \"CVE-2024-1082\",\n  \"process\": \"exploit_payload.exe\",\n  \"privileges_requested\": \"SeDebugPrivilege, SeImpersonatePrivilege\",\n  \"result\": \"BLOCKED_BY_AEGIS_SHIELD\",\n  \"system_integrity_level\": \"High\",\n  \"user_context\": \"guest_temp\"\n}",
+      "aiExplanation": "HIGH: Local privilege escalation exploit targeted WS-ENG-L12 using a known Windows kernel memory corruption vulnerability. The Aegis Shield protection engine successfully blocked the exploit payload before SYSTEM token delegation.",
+      "aiRemediation": "1. Flag host WS-ENG-L12 for immediate operating system security updates and hotfixes.\n2. Audit user 'guest_temp' credentials and session logs.\n3. Run a comprehensive malware scan on host WS-ENG-L12."
+    },
+    {
+      "id": "alt_1005",
+      "title": "Potential Data Exfiltration via DNS Tunneling",
+      "source": "Core DNS-Query-Logger",
+      "category": "Exfiltration",
+      "severity": "MEDIUM",
+      "status": "DISMISSED",
+      "timestamp": "2026-07-01T02:15:30Z",
+      "description": "Abnormally long subdomains queried in high frequency to dynamic DNS provider 'tunneling-threat.biz'. Pattern consistent with Cobalt Strike DNS beacons.",
+      "hostname": "DC-PRIMARY-01",
+      "ipAddress": "10.0.1.10",
+      "mitreTactic": "Command and Control (TA0011)",
+      "mitreTechnique": "Application Layer Protocol: DNS (T1071.004)",
+      "rawPayload": "{\n  \"dns_server\": \"10.0.1.10\",\n  \"query_type\": \"TXT\",\n  \"queries_count\": 5820,\n  \"average_subdomain_length\": 74,\n  \"sample_queries\": [\n    \"a098efcb123aa9e.tunneling-threat.biz\",\n    \"f902ecbc0029bce.tunneling-threat.biz\",\n    \"093dcd3e1411ade.tunneling-threat.biz\"\n  ]\n}"
+    }
+  ],
+  "cases": [
+    {
+      "id": "case_edr_1783753686399",
+      "title": "Auto-Escalated EDR Intrusion: Parag",
+      "description": "This critical case was provisioned autonomously by AegisAI following EDR compromise signature mapping on asset host Parag. Identified compromised vector: Malware execution: LSASS credential dumper (mimikatz.exe, PID 7605). Immediate host network segment containment required.",
+      "severity": "CRITICAL",
+      "status": "OPEN",
+      "assignedTo": "Parag Patel",
+      "createdAt": "2026-07-11T07:08:06.399Z",
+      "updatedAt": "2026-07-11T07:08:06.399Z",
+      "alertIds": [
+        "alt_edr_1783753686399"
+      ],
+      "comments": [
+        {
+          "id": "cmt_auto_1783753686399",
+          "author": "AegisAI Auto-Triage",
+          "timestamp": "2026-07-11T07:08:06.399Z",
+          "text": "[AUTONOMOUS ESALATION] Critical EDR telemetry received. Host isolated in SIEM registry. Action required: Isolate host at earliest opportunity."
+        }
+      ],
+      "history": [
+        {
+          "timestamp": "2026-07-11T07:08:06.399Z",
+          "actor": "AegisAI Engine",
+          "action": "Autonomous case established following matching signature: T1003 (OS Credential Dumping)"
+        }
+      ]
+    },
+    {
+      "id": "case_3001",
+      "title": "Active Intrusion Investigation: SQL Database Target",
+      "description": "Consolidated alerts regarding ransomware patterns on SQL-PROD-01 and credential exfiltration. Correlating suspicious outbound commands with PowerShell scripts.",
+      "severity": "CRITICAL",
+      "status": "INVESTIGATING",
+      "assignedTo": "Parag Patel",
+      "createdAt": "2026-07-01T04:15:00Z",
+      "updatedAt": "2026-07-01T04:30:00Z",
+      "alertIds": [
+        "alt_1001",
+        "alt_1002"
+      ],
+      "comments": [
+        {
+          "id": "cmt_1",
+          "author": "Parag Patel",
+          "timestamp": "2026-07-01T04:18:00Z",
+          "text": "I isolated SQL-PROD-01 from the primary backend subnet. Active endpoint scanning is currently running via Aegis Shield agent."
+        },
+        {
+          "id": "cmt_2",
+          "author": "Beta Analyst",
+          "timestamp": "2026-07-01T04:25:00Z",
+          "text": "The Source IP on the AWS credential access alert (185.190.140.22) also matches a known Tor Exit Node. This is definitely malicious."
+        }
+      ],
+      "history": [
+        {
+          "timestamp": "2026-07-01T04:15:00Z",
+          "actor": "System AI Auto-Escalation",
+          "action": "Case automatically provisioned for Critical Alert: alt_1001"
+        },
+        {
+          "timestamp": "2026-07-01T04:16:00Z",
+          "actor": "System AI Auto-Escalation",
+          "action": "Assigned case to Senior SOC Lead Parag Patel based on workload matching"
+        },
+        {
+          "timestamp": "2026-07-01T04:18:00Z",
+          "actor": "Parag Patel",
+          "action": "Added initial investigation comment and initiated SQL network isolation"
+        },
+        {
+          "timestamp": "2026-07-01T04:22:00Z",
+          "actor": "Parag Patel",
+          "action": "Linked Alert alt_1002 (AWS GuardDuty access) to this incident"
+        }
+      ]
+    },
+    {
+      "id": "case_3002",
+      "title": "Credential Spraying Protection Gateway",
+      "description": "Monitoring Gateway brute force attempts to verify firewall automated mitigation active rules.",
+      "severity": "MEDIUM",
+      "status": "OPEN",
+      "assignedTo": "Beta Analyst",
+      "createdAt": "2026-07-01T04:24:00Z",
+      "updatedAt": "2026-07-01T04:24:00Z",
+      "alertIds": [
+        "alt_1003"
+      ],
+      "comments": [],
+      "history": [
+        {
+          "timestamp": "2026-07-01T04:24:00Z",
+          "actor": "System AI",
+          "action": "Case created and assigned to L1 Beta Analyst"
+        }
+      ]
+    },
+    {
+      "id": "case_3003",
+      "title": "Kernel EoP Mitigation Review",
+      "description": "Review of blocked local exploit signature on host WS-ENG-L12 to verify guest_temp permission settings.",
+      "severity": "HIGH",
+      "status": "RESOLVED",
+      "assignedTo": "Parag Patel",
+      "createdAt": "2026-06-30T22:10:00Z",
+      "updatedAt": "2026-07-01T01:30:00Z",
+      "alertIds": [
+        "alt_1004"
+      ],
+      "comments": [
+        {
+          "id": "cmt_3",
+          "author": "Parag Patel",
+          "timestamp": "2026-07-01T01:25:00Z",
+          "text": "Local guest session terminated, credential reset applied, KB security update compiled on workstation. Verification complete."
+        }
+      ],
+      "history": [
+        {
+          "timestamp": "2026-06-30T22:10:00Z",
+          "actor": "Parag Patel",
+          "action": "Case initiated following L2 escalation trigger"
+        },
+        {
+          "timestamp": "2026-07-01T01:30:00Z",
+          "actor": "Parag Patel",
+          "action": "Status updated to RESOLVED following credential audit and patch verification"
+        }
+      ]
+    }
+  ],
+  "threatIntel": [
+    {
+      "id": "ti_1",
+      "indicator": "185.190.140.22",
+      "type": "IP",
+      "malwareFamily": "Tor Exit Node / Bulletproof Hosting",
+      "threatScore": 92,
+      "status": "Active",
+      "firstSeen": "2026-06-15T12:00:00Z",
+      "lastSeen": "2026-07-01T04:00:00Z",
+      "source": "AbuseIPDB / Aegis Engine",
+      "description": "Host identified as malicious SOCKS5 proxy and Tor exit node. Highly correlated with AWS API reconnaissance activities."
+    },
+    {
+      "id": "ti_2",
+      "indicator": "198.51.100.74",
+      "type": "IP",
+      "malwareFamily": "SSH Botnet Spray Core",
+      "threatScore": 78,
+      "status": "Active",
+      "firstSeen": "2026-06-28T01:20:00Z",
+      "lastSeen": "2026-07-01T04:20:00Z",
+      "source": "Spamhaus Threat Feed",
+      "description": "Active server brute-forcing standard SSH credentials globally. Target nodes typically encounter massive root logins."
+    },
+    {
+      "id": "ti_3",
+      "indicator": "tunneling-threat.biz",
+      "type": "Domain",
+      "malwareFamily": "Cobalt Strike Beacon DNS Command-Center",
+      "threatScore": 99,
+      "status": "Active",
+      "firstSeen": "2026-05-10T10:00:00Z",
+      "lastSeen": "2026-06-30T23:50:00Z",
+      "source": "Mandiant Threat Feed",
+      "description": "Dynamic domain utilized for base64 encoded exfiltration and DNS tunnel control. Associated with APT29 campaigns."
+    },
+    {
+      "id": "ti_4",
+      "indicator": "f892ecba82c9e7829d10eefab99120ce9a12bc",
+      "type": "FileHash",
+      "malwareFamily": "Aegis Ransomware Encrypter Binary",
+      "threatScore": 100,
+      "status": "Active",
+      "firstSeen": "2026-06-30T15:00:00Z",
+      "lastSeen": "2026-07-01T04:10:00Z",
+      "source": "VirusTotal Community",
+      "description": "SHA256 hash representing the compiled ransomware encrypter utility executing power-encryption calls."
+    }
+  ],
+  "timeline": [
+    {
+      "id": "tl_auto_1783753686399",
+      "caseId": "case_edr_1783753686399",
+      "timestamp": "2026-07-11T07:08:06.399Z",
+      "title": "EDR Alarm Triggered: Parag",
+      "description": "Adversary behavioral signature detected: Malware execution: LSASS credential dumper (mimikatz.exe, PID 7605).",
+      "actor": "AegisAgent Live",
+      "type": "alert"
+    },
+    {
+      "id": "tl_1",
+      "caseId": "case_3001",
+      "timestamp": "2026-07-01T03:52:10Z",
+      "title": "Anomalous Cloud Secrets Fetch Event",
+      "description": "AWS GuardDuty reported IAM Principal Developer-Parag fetched DB Secrets from Tor exit proxy 185.190.140.22.",
+      "actor": "AWS GuardDuty Engine",
+      "type": "alert"
+    },
+    {
+      "id": "tl_2",
+      "caseId": "case_3001",
+      "timestamp": "2026-07-01T04:10:00Z",
+      "title": "Ransomware File Encryption Detected",
+      "description": "CrowdStrike Falcon triggered critical remediation blocker on SQL-PROD-01 following 342 file encryptions.",
+      "actor": "CrowdStrike Falcon",
+      "type": "alert"
+    },
+    {
+      "id": "tl_3",
+      "caseId": "case_3001",
+      "timestamp": "2026-07-01T04:15:00Z",
+      "title": "Case Creation & Auto-Triage",
+      "description": "SIEM Case 3001 provisioned. Correlated events based on host vulnerability mappings.",
+      "actor": "AegisAI Agentic Orchestrator",
+      "type": "status"
+    },
+    {
+      "id": "tl_4",
+      "caseId": "case_3001",
+      "timestamp": "2026-07-01T04:18:00Z",
+      "title": "Host Isolated & Quarantined",
+      "description": "Parag Patel applied network layer microsegmentation isolate on SQL-PROD-01.",
+      "actor": "Parag Patel",
+      "type": "remediation"
+    }
+  ],
+  "logs": [
+    {
+      "id": "log_alarm_1783753686399",
+      "timestamp": "2026-07-11T07:08:06.399Z",
+      "level": "SECURITY",
+      "component": "EDR Guard",
+      "message": "[ALARM TRIGGERED] Compromise signature matched on host Parag. Telemetry category: T1003 (OS Credential Dumping). Alert injected.",
+      "user": "System"
+    },
+    {
+      "id": "log_agent_1783753686399",
+      "timestamp": "2026-07-11T07:08:06.399Z",
+      "level": "INFO",
+      "component": "EDR Receiver",
+      "message": "[AegisAgent] Ingestion heartbeat processed for host Parag (192.168.1.14)",
+      "user": "System"
+    },
+    {
+      "id": "log_1",
+      "timestamp": "2026-07-01T04:30:10Z",
+      "level": "INFO",
+      "component": "Core Engine",
+      "message": "SIEM database synchronization committed successfully. 5 healthy clusters reporting active telemetry.",
+      "user": "System"
+    },
+    {
+      "id": "log_2",
+      "timestamp": "2026-07-01T04:28:45Z",
+      "level": "SECURITY",
+      "component": "IAM Guardian",
+      "message": "Administrative console logged in successfully for user: parag_soc.",
+      "user": "parag_soc"
+    },
+    {
+      "id": "log_3",
+      "timestamp": "2026-07-01T04:25:00Z",
+      "level": "WARNING",
+      "component": "Network Shield",
+      "message": "Repetitive packet drops triggered for source IP: 198.51.100.74 on port 22.",
+      "user": "System"
+    },
+    {
+      "id": "log_4",
+      "timestamp": "2026-07-01T04:19:12Z",
+      "level": "SECURITY",
+      "component": "SOAR Executor",
+      "message": "API Command 'IsolateHost' executed on CrowdStrike client API. Target hostname: SQL-PROD-01.",
+      "user": "parag_soc"
+    },
+    {
+      "id": "log_5",
+      "timestamp": "2026-07-01T04:10:05Z",
+      "level": "ERROR",
+      "component": "Agent Collector",
+      "message": "High file entropy threshold exceeded on SQL-PROD-01. Disk IOPS spiked over 450%. Triggering autonomous incident analyzer.",
+      "user": "System"
+    }
+  ],
+  "reports": [
+    {
+      "id": "live-exec-1783752018343",
+      "title": "Live Report live-exec-1783752018343",
+      "type": "Executive",
+      "generatedAt": "2026-07-11T06:40:20.148Z",
+      "generatedBy": "Live Backend",
+      "status": "Completed",
+      "format": "PDF",
+      "summary": "Auto-generated report artifact for live telemetry and incident data.",
+      "sections": {
+        "executiveSummary": "A live report snapshot was generated because the requested report was not already persisted.",
+        "technicalAnalysis": "The backend generated a fallback artifact for download compatibility.",
+        "affectedAssets": "Local telemetry stream and active incident context.",
+        "riskScore": 72,
+        "timeline": "Auto-generated at request time.",
+        "mitreMapping": "T1059, T1562",
+        "indicatorsOfCompromise": "Live telemetry signals",
+        "recommendations": "Review the latest analyst findings and verify containment state.",
+        "conclusion": "Fallback artifact generation completed successfully."
+      }
+    },
+    {
+      "id": "live-exec-1783673249932",
+      "title": "Live Report live-exec-1783673249932",
+      "type": "Executive",
+      "generatedAt": "2026-07-10T08:47:30.198Z",
+      "generatedBy": "Live Backend",
+      "status": "Completed",
+      "format": "PDF",
+      "summary": "Auto-generated report artifact for live telemetry and incident data.",
+      "sections": {
+        "executiveSummary": "A live report snapshot was generated because the requested report was not already persisted.",
+        "technicalAnalysis": "The backend generated a fallback artifact for download compatibility.",
+        "affectedAssets": "Local telemetry stream and active incident context.",
+        "riskScore": 72,
+        "timeline": "Auto-generated at request time.",
+        "mitreMapping": "T1059, T1562",
+        "indicatorsOfCompromise": "Live telemetry signals",
+        "recommendations": "Review the latest analyst findings and verify containment state.",
+        "conclusion": "Fallback artifact generation completed successfully."
+      }
+    },
+    {
+      "id": "live-tech-1783673196729",
+      "title": "Live Report live-tech-1783673196729",
+      "type": "Technical",
+      "generatedAt": "2026-07-10T08:46:37.730Z",
+      "generatedBy": "Live Backend",
+      "status": "Completed",
+      "format": "PDF",
+      "summary": "Auto-generated report artifact for live telemetry and incident data.",
+      "sections": {
+        "executiveSummary": "A live report snapshot was generated because the requested report was not already persisted.",
+        "technicalAnalysis": "The backend generated a fallback artifact for download compatibility.",
+        "affectedAssets": "Local telemetry stream and active incident context.",
+        "riskScore": 72,
+        "timeline": "Auto-generated at request time.",
+        "mitreMapping": "T1059, T1562",
+        "indicatorsOfCompromise": "Live telemetry signals",
+        "recommendations": "Review the latest analyst findings and verify containment state.",
+        "conclusion": "Fallback artifact generation completed successfully."
+      }
+    },
+    {
+      "id": "rep_1783673095055",
+      "title": "Verification Report",
+      "type": "Incident",
+      "generatedAt": "2026-07-10T08:44:55.055Z",
+      "generatedBy": "Parag Patel",
+      "status": "Completed",
+      "format": "PDF",
+      "summary": "Created during endpoint verification",
+      "sections": {
+        "executiveSummary": "An executive overview detailing enterprise defensive postures, core mitigations, and network segmentation assessments.",
+        "technicalAnalysis": "Detailed threat hunting analysis demonstrating process lifecycle verification and DNS tunneling detections.",
+        "affectedAssets": "Core cloud backend instances and high-value database targets.",
+        "riskScore": 75,
+        "timeline": "N/A",
+        "mitreMapping": "T1555 (Credentials from Password Stores), T1486 (Data Encrypted for Impact)",
+        "indicatorsOfCompromise": "N/A",
+        "recommendations": "Enforce strong identity standards, patch local CVE targets, and restrict external service access APIs.",
+        "conclusion": "Enterprise defenses remained stable following rapid orchestration."
+      }
+    },
+    {
+      "id": "rep_1783672588800",
+      "title": "hy",
+      "type": "Incident",
+      "generatedAt": "2026-07-10T08:36:28.800Z",
+      "generatedBy": "Parag Patel",
+      "status": "Completed",
+      "format": "PDF",
+      "summary": "hyy...",
+      "sections": {
+        "executiveSummary": "An executive overview detailing enterprise defensive postures, core mitigations, and network segmentation assessments.",
+        "technicalAnalysis": "Detailed threat hunting analysis demonstrating process lifecycle verification and DNS tunneling detections.",
+        "affectedAssets": "Core cloud backend instances and high-value database targets.",
+        "riskScore": 75,
+        "timeline": "N/A",
+        "mitreMapping": "T1555 (Credentials from Password Stores), T1486 (Data Encrypted for Impact)",
+        "indicatorsOfCompromise": "N/A",
+        "recommendations": "Enforce strong identity standards, patch local CVE targets, and restrict external service access APIs.",
+        "conclusion": "Enterprise defenses remained stable following rapid orchestration."
+      }
+    },
+    {
+      "id": "rep_1",
+      "title": "Executive Threat Briefing: Ransomware Containment",
+      "type": "Incident",
+      "generatedAt": "2026-07-01T04:25:00Z",
+      "generatedBy": "Parag Patel",
+      "status": "Completed",
+      "format": "PDF",
+      "summary": "This report details the swift detection, evaluation, and network containment of a critical ransomware attack targeting database node SQL-PROD-01 on July 1, 2026.",
+      "sections": {
+        "executiveSummary": "A critical ransomware threat attempted to encrypt critical database segments on the high-value production server SQL-PROD-01. Within 5 minutes of event trigger, the threat was triaged by AegisAI and the database host was fully isolated by Parag Patel, successfully containing the infection vectors and ensuring 100% data preservation.",
+        "technicalAnalysis": "PowerShell ransomware scripts executed mass file encryptions under privilege-compromised administrator credentials. The script invoked volume shadow removal tools to eliminate system rollback caches. File entropy analyzer computed massive 7.92 encryption thresholds before remediation cutoff.",
+        "affectedAssets": "SQL-PROD-01.aegis.internal (Host IP: 10.0.12.45). This asset houses core user profiles and transactional DB backups.",
+        "riskScore": 95,
+        "timeline": "03:52 UTC: AWS GuardDuty anomalous credential access\n04:10 UTC: Host filesystem file-encryption spike\n04:15 UTC: Case created and assigned to Parag Patel\n04:18 UTC: Host isolated successfully",
+        "mitreMapping": "T1486 (Data Encrypted for Impact), T1059 (Command and Scripting Interpreter: PowerShell), T1555 (Credentials from Password Stores)",
+        "indicatorsOfCompromise": "Tor Node IP: 185.190.140.22\nRansomware Hash: f892ecba82c9e7829d10eefab99120ce9a12bc\nFile extension: .aegis_ransom",
+        "recommendations": "1. Update Local Group policy to block PowerShell execution scripts for unauthorized domain guest administrators.\n2. Mandate multi-factor authentication for AWS API access across AWS assumed developer roles.",
+        "conclusion": "AegisAI combined with prompt SOC analyst orchestration successfully identified, analyzed, and mitigated a business-disrupting ransomware threat, establishing highly durable resilience frameworks."
+      }
+    }
+  ],
+  "settings": {
+    "systemName": "AegisAI Enterprise SIEM & Autonomous SOAR Console",
+    "retentionDays": 90,
+    "autoEscalate": true,
+    "notificationsEnabled": true,
+    "emailRecipient": "paragpateld1020@gmail.com",
+    "activeIntegrations": [
+      "CrowdStrike Falcon",
+      "AWS GuardDuty",
+      "Slack Alerts",
+      "VirusTotal Core",
+      "AbuseIPDB Lookup"
+    ]
+  },
+  "agentTelemetry": {
+    "Parag": {
+      "hostname": "Parag",
+      "ipAddress": "192.168.1.14",
+      "cpuUsage": 94.2,
+      "ramUsage": 88.5,
+      "diskUsage": 41.9,
+      "processes": [
+        {
+          "id": 7605,
+          "name": "mimikatz.exe",
+          "workingSet": 15.6,
+          "path": "C:\\Users\\Public\\mimikatz.exe"
+        },
+        {
+          "id": 7432,
+          "name": "Code.exe",
+          "workingSet": 512.5,
+          "cpuPercent": 52.9,
+          "path": "C:\\Users\\DELL\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+        },
+        {
+          "id": 14936,
+          "name": "Code.exe",
+          "workingSet": 501.3,
+          "cpuPercent": 30.7,
+          "path": "C:\\Users\\DELL\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+        },
+        {
+          "id": 5716,
+          "name": "MsMpEng.exe",
+          "workingSet": 495,
+          "cpuPercent": 189,
+          "path": "C:\\ProgramData\\Microsoft\\Windows Defender\\Platform\\4.18.26060.3008-0\\MsMpEng.exe"
+        },
+        {
+          "id": 14488,
+          "name": "PhoneExperienceHost.exe",
+          "workingSet": 396.7,
+          "cpuPercent": 1.4,
+          "path": "C:\\Program Files\\WindowsApps\\Microsoft.YourPhone_1.26052.144.0_x64__8wekyb3d8bbwe\\PhoneExperienceHost.exe"
+        },
+        {
+          "id": 14856,
+          "name": "chrome.exe",
+          "workingSet": 371,
+          "cpuPercent": 14.6,
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        },
+        {
+          "id": 10628,
+          "name": "explorer.exe",
+          "workingSet": 362.1,
+          "cpuPercent": 3.4,
+          "path": "C:\\Windows\\explorer.exe"
+        },
+        {
+          "id": 8800,
+          "name": "chrome.exe",
+          "workingSet": 361.6,
+          "cpuPercent": 41.5,
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        },
+        {
+          "id": 15656,
+          "name": "chrome.exe",
+          "workingSet": 353.1,
+          "cpuPercent": 79.7,
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        },
+        {
+          "id": 7172,
+          "name": "chrome.exe",
+          "workingSet": 310.5,
+          "cpuPercent": 0,
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        },
+        {
+          "id": 16380,
+          "name": "chrome.exe",
+          "workingSet": 305.8,
+          "cpuPercent": 0.3,
+          "path": "C:\\Program Files\\Google\\Chrome\\Application\\chrome.exe"
+        },
+        {
+          "id": 6040,
+          "name": "splunkd.exe",
+          "workingSet": 249.6,
+          "cpuPercent": 20.7,
+          "path": "C:\\Program Files\\Splunk\\bin\\splunkd.exe"
+        },
+        {
+          "id": 12136,
+          "name": "MSPCManager.exe",
+          "workingSet": 244.9,
+          "cpuPercent": 1.4,
+          "path": "C:\\Program Files\\WindowsApps\\Microsoft.MicrosoftPCManager_3.21.4.0_x64__8wekyb3d8bbwe\\PCManager\\MSPCManager.exe"
+        },
+        {
+          "id": 3824,
+          "name": "MemCompression",
+          "workingSet": 220.1,
+          "cpuPercent": 0.3,
+          "path": "MemCompression"
+        },
+        {
+          "id": 3752,
+          "name": "Code.exe",
+          "workingSet": 213.4,
+          "cpuPercent": 6,
+          "path": "C:\\Users\\DELL\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+        },
+        {
+          "id": 21932,
+          "name": "Code.exe",
+          "workingSet": 208.4,
+          "cpuPercent": 39.9,
+          "path": "C:\\Users\\DELL\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+        },
+        {
+          "id": 10516,
+          "name": "CrossDeviceService.exe",
+          "workingSet": 204.8,
+          "cpuPercent": 2.6,
+          "path": "C:\\Program Files\\WindowsApps\\MicrosoftWindows.CrossDevice_1.26042.110.0_x64__cw5n1h2txyewy\\CrossDeviceService.exe"
+        },
+        {
+          "id": 3200,
+          "name": "Code.exe",
+          "workingSet": 194.8,
+          "cpuPercent": 57,
+          "path": "C:\\Users\\DELL\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+        },
+        {
+          "id": 14596,
+          "name": "node.exe",
+          "workingSet": 187.5,
+          "cpuPercent": 0.3,
+          "path": "C:\\Program Files\\nodejs\\node.exe"
+        },
+        {
+          "id": 11424,
+          "name": "StartMenuExperienceHost.exe",
+          "workingSet": 185.1,
+          "cpuPercent": 0,
+          "path": "C:\\Windows\\SystemApps\\Microsoft.Windows.StartMenuExperienceHost_cw5n1h2txyewy\\StartMenuExperienceHost.exe"
+        },
+        {
+          "id": 17020,
+          "name": "Code.exe",
+          "workingSet": 185,
+          "cpuPercent": 3.7,
+          "path": "C:\\Users\\DELL\\AppData\\Local\\Programs\\Microsoft VS Code\\Code.exe"
+        }
+      ],
+      "connections": [
+        {
+          "localAddress": "192.168.1.14",
+          "localPort": 49152,
+          "remoteAddress": "185.220.101.4",
+          "remotePort": 4444,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "127.0.0.1",
+          "localPort": 8191,
+          "remoteAddress": "127.0.0.1",
+          "remotePort": 2006,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "192.168.1.14",
+          "localPort": 9851,
+          "remoteAddress": "172.67.75.28",
+          "remotePort": 443,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "192.168.1.14",
+          "localPort": 137,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "NONE"
+        },
+        {
+          "localAddress": "127.0.0.1",
+          "localPort": 1987,
+          "remoteAddress": "127.0.0.1",
+          "remotePort": 51160,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "fe80::9ddc:3ae5:5be8:7af8",
+          "localPort": 63393,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "NONE"
+        },
+        {
+          "localAddress": "127.0.0.1",
+          "localPort": 55715,
+          "remoteAddress": "127.0.0.1",
+          "remotePort": 8191,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "0.0.0.0",
+          "localPort": 5353,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "NONE"
+        },
+        {
+          "localAddress": "::",
+          "localPort": 5355,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "NONE"
+        },
+        {
+          "localAddress": "0.0.0.0",
+          "localPort": 49665,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "LISTEN"
+        },
+        {
+          "localAddress": "127.0.0.1",
+          "localPort": 8001,
+          "remoteAddress": "127.0.0.1",
+          "remotePort": 34759,
+          "state": "TIME_WAIT"
+        },
+        {
+          "localAddress": "127.0.0.1",
+          "localPort": 50671,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "LISTEN"
+        },
+        {
+          "localAddress": "::",
+          "localPort": 7680,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "LISTEN"
+        },
+        {
+          "localAddress": "127.0.0.1",
+          "localPort": 14331,
+          "remoteAddress": "127.0.0.1",
+          "remotePort": 8191,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "127.0.0.1",
+          "localPort": 2006,
+          "remoteAddress": "127.0.0.1",
+          "remotePort": 8191,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "192.168.1.14",
+          "localPort": 63870,
+          "remoteAddress": "172.67.69.226",
+          "remotePort": 443,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "::",
+          "localPort": 24678,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "LISTEN"
+        },
+        {
+          "localAddress": "192.168.1.14",
+          "localPort": 5353,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "NONE"
+        },
+        {
+          "localAddress": "::",
+          "localPort": 49664,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "LISTEN"
+        },
+        {
+          "localAddress": "127.0.0.1",
+          "localPort": 34763,
+          "remoteAddress": "127.0.0.1",
+          "remotePort": 9997,
+          "state": "TIME_WAIT"
+        },
+        {
+          "localAddress": "::",
+          "localPort": 49668,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "LISTEN"
+        },
+        {
+          "localAddress": "::1",
+          "localPort": 24678,
+          "remoteAddress": "::1",
+          "remotePort": 29130,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "192.168.1.14",
+          "localPort": 41071,
+          "remoteAddress": "20.189.172.32",
+          "remotePort": 443,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "::",
+          "localPort": 135,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "LISTEN"
+        },
+        {
+          "localAddress": "127.0.0.1",
+          "localPort": 50673,
+          "remoteAddress": "127.0.0.1",
+          "remotePort": 50671,
+          "state": "ESTABLISHED"
+        },
+        {
+          "localAddress": "127.0.0.1",
+          "localPort": 50669,
+          "remoteAddress": "*",
+          "remotePort": 0,
+          "state": "LISTEN"
+        }
+      ],
+      "services": [
+        {
+          "name": "WinDefend",
+          "displayName": "Windows Defender Antivirus Service",
+          "status": "RUNNING"
+        },
+        {
+          "name": "MpsSvc",
+          "displayName": "Windows Defender Firewall",
+          "status": "RUNNING"
+        },
+        {
+          "name": "AegisAgent",
+          "displayName": "AegisAI Local EDR Daemon",
+          "status": "RUNNING"
+        }
+      ],
+      "eventLogs": [
+        {
+          "timestamp": "2026-07-11T12:38:04.796321",
+          "id": 4624,
+          "source": "Security-Auditing",
+          "message": "User login session verified on local workstation.",
+          "level": "INFO"
+        },
+        {
+          "timestamp": "2026-07-11T12:38:04.796321",
+          "id": 7036,
+          "source": "Service-Control-Manager",
+          "message": "The Windows Defender Antivirus service was launched.",
+          "level": "INFO"
+        }
+      ],
+      "lastCheckIn": "2026-07-11T07:08:06.399Z"
+    }
+  }
+}

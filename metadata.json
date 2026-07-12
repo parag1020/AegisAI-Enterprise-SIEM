@@ -1,0 +1,6 @@
+{
+  "name": "AegisAI",
+  "description": "An advanced, autonomous, agentic SIEM and Incident Response platform designed for SOC Analysts to analyze, map, and remediate cybersecurity threats using Gemini-powered AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
